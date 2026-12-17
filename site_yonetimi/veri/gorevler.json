@@ -1,0 +1,5 @@
+[
+  {"kullanici_no": "C0001", "kayit_no": "A1042", "yer": "B Blok", "aciklama": "Asansör 3. katta duruyor, kapısı açılmıyor", "oncelik": "yuksek", "hedef_tarih": "2026-12-18", "durum": "parca_bekliyor"},
+  {"kullanici_no": "C0001", "kayit_no": "A1044", "yer": "C Blok", "aciklama": "Giriş katı koridor lambası yanmıyor", "oncelik": "normal", "hedef_tarih": "2026-12-21", "durum": "atandi"},
+  {"kullanici_no": "C0003", "kayit_no": "T2007", "yer": "A Blok", "aciklama": "Merdiven boşluğu genel temizlik", "oncelik": "normal", "hedef_tarih": "2026-12-19", "durum": "atandi"}
+]

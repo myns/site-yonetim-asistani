@@ -1,0 +1,8 @@
+[
+  {"kullanici_no": "S0001", "ad_soyad": "Derya Örnek", "daire": "B Blok 12", "donem": "2026-11", "tutar": 3200, "son_odeme": "2026-11-10", "odemeler": [{"tarih": "2026-11-06", "tutar": 3200}], "geciken_tam_ay": 0, "gecikme_tazminati": 0, "kalan_borc": 0},
+  {"kullanici_no": "S0001", "ad_soyad": "Derya Örnek", "daire": "B Blok 12", "donem": "2026-12", "tutar": 3200, "son_odeme": "2026-12-10", "odemeler": [{"tarih": "2026-12-08", "tutar": 3200}], "geciken_tam_ay": 0, "gecikme_tazminati": 0, "kalan_borc": 0},
+  {"kullanici_no": "S0002", "ad_soyad": "Umut Deneme", "daire": "A Blok 5", "donem": "2026-11", "tutar": 3200, "son_odeme": "2026-11-10", "odemeler": [], "geciken_tam_ay": 1, "gecikme_tazminati": 160, "kalan_borc": 3360},
+  {"kullanici_no": "S0002", "ad_soyad": "Umut Deneme", "daire": "A Blok 5", "donem": "2026-12", "tutar": 3200, "son_odeme": "2026-12-10", "odemeler": [{"tarih": "2026-12-09", "tutar": 3200}], "geciken_tam_ay": 0, "gecikme_tazminati": 0, "kalan_borc": 0},
+  {"kullanici_no": "S0003", "ad_soyad": "Ekin Temsili", "daire": "C Blok 20", "donem": "2026-12", "tutar": 3200, "son_odeme": "2026-12-10", "odemeler": [{"tarih": "2026-12-04", "tutar": 3200}, {"tarih": "2026-12-05", "tutar": 3200}], "geciken_tam_ay": 0, "gecikme_tazminati": 0, "kalan_borc": -3200},
+  {"kullanici_no": "S0004", "ad_soyad": "Deniz Kurgu", "daire": "B Blok 3", "donem": "2026-12", "tutar": 3200, "son_odeme": "2026-12-10", "odemeler": [{"tarih": "2026-12-10", "tutar": 3200}], "geciken_tam_ay": 0, "gecikme_tazminati": 0, "kalan_borc": 0}
+]

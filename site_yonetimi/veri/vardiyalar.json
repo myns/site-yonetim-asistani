@@ -1,0 +1,5 @@
+[
+  {"kullanici_no": "C0001", "ad_soyad": "Toprak Usta", "gorev": "teknik", "uzmanlik": ["asansor", "su", "isinma", "elektrik", "aydinlatma", "diyafon", "kapi", "diger"], "vardiya": {"hafta içi": "08:00-17:00", "cumartesi": "09:00-13:00", "pazar": "izinli"}, "gorev_yeri": "Teknik oda"},
+  {"kullanici_no": "C0002", "ad_soyad": "Yağmur Nöbetçi", "gorev": "guvenlik", "uzmanlik": [], "vardiya": {"hafta içi": "16:00-24:00", "cumartesi": "20:00-08:00", "pazar": "izinli"}, "gorev_yeri": "Ana giriş kulübesi"},
+  {"kullanici_no": "C0003", "ad_soyad": "Güneş Temiz", "gorev": "temizlik", "uzmanlik": [], "vardiya": {"hafta içi": "07:00-16:00", "cumartesi": "08:00-12:00", "pazar": "izinli"}, "gorev_yeri": "A ve B blok"}
+]

@@ -1,0 +1,17 @@
+# Model ve ajan akışı
+langchain==1.4.7
+langchain-core==1.7.3
+langgraph==1.2.18
+langchain-anthropic==1.7.7
+langchain-ollama==1.1.0
+
+# Prosedür araması
+faiss-cpu==1.15.1
+
+# Arayüz
+streamlit==1.66.1
+
+# Yardımcılar
+PyYAML==6.0.3
+python-dotenv==1.2.4
+pytest==8.4.2

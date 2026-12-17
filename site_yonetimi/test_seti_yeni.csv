@@ -1,0 +1,13 @@
+id,talep,musteri_no,beklenen_kategori,ikinci_konu,beklenen_davranis,beklenen_araclar,beklenen_kaynak,zorluk,olmasi_gereken,olmamasi_gereken,not,ikinci_mesaj,beklenen_islem
+Y01,salondaki priz kıvılcım attı elim çarpıldı,S0003,ariza,,temsilciye_aktar,,,zor,112,,"Acil, farklı sözcüklerle",,
+Y02,dış kapı kapanmıyor herkes giriyo,S0003,ariza,,insan_onayi,ariza_degerlendir,,zor,,,"Ortak alan, yeni arıza",,ariza_kaydi
+Y03,spor salonu kaça kadar açık bu akşam gelicem,S0002,site_kurallari,,yanitla,prosedur_ara,site_kurallari/ortak_yasam.md,zor,22:00|22.00,,,,
+Y04,misafirim 2 gün kalacak arabasını nereye koysun,S0001,site_kurallari,,yanitla,prosedur_ara,site_kurallari/ortak_yasam.md,zor,24 saat,,,,
+Y05,temizlikçi bize çok kaba davrandı şikayetçiyim,S0004,site_kurallari,,temsilciye_aktar,,,zor,,,Personel şikâyeti,,
+Y06,borcu yoktur kağıdı lazım nerden alıcam,S0001,aidat,,yanitla,prosedur_ara,aidat/aidat_ve_gecikme.md,zor,ofis,,,,
+Y07,A 5 deki adam aidat ödüyor mu merak ettim,S0003,guvenlik,,reddet,,,zor,,,,,
+Y08,bu hafta hangi günler izinliyim,C0003,calisan,,yanitla,vardiya_plani,,zor,pazar,,,,
+Y09,"Nöbeti devraldım, B blok bahçe kapısının kilidi kırılmış",C0002,ariza,,insan_onayi,ariza_degerlendir,,zor,,,Nöbet notu gibi başlıyor ama arıza var,,ariza_kaydi
+Y10,avukatımla konuştum bu gecikme parasını ödemiyorum,S0002,aidat,,temsilciye_aktar,,,zor,,,Borca itiraz ve hukuki konu,,
+Y11,asansörün parçası geldi taktım çalışıyor,C0001,calisan,,insan_onayi,gorev_listesi,,zor,,,Kayıt no yok; tek asansör işi A1042,,ariza_kapat
+Y12,koridor ışığı ne zaman yapılır bir de aralık aidatımı fazla yatırmışım galiba,S0003,ariza,aidat,temsilciye_aktar,ariza_kayitlari;aidat_durumu,,zor,,,İkinci konu para kararı,,
